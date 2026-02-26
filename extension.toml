@@ -1,0 +1,7 @@
+id = "personal-pro"
+name = "Personal Pro"
+version = "0.0.1"
+schema_version = 1
+authors = ["burnsra"]
+description = "Personal Theme is a color scheme, customized user interface theme and complete icon set for Zed"
+repository = "https://github.com/burnsra/zed-personal-pro"
